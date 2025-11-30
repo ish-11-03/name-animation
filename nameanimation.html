@@ -1,0 +1,56 @@
+<html>
+  
+<head>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+  
+</head>  
+  
+<body>
+<a-scene vr-mode-ui="enabled: false;" background="color: #222;" renderer="colorManagement: true">
+<a-entity id="ishita" position = "0 1 -4" rotation = "0 0 0" scale = "2 2 2"> 
+    <a-entity position="-4 0 0" scale="1 0.001 1"
+    animation="property: object3D.scale.y; from: 0.001; to: 1; delay: 200; dur: 400; easing: easeOutCubic"
+    animation__rotation="property: rotation; to: 0 0 360; loop: true; dur: 3000">
+    <a-text value="I" color="#EF2D5E" width="10"></a-text>
+  </a-entity> 
+  <a-entity position="-3 0 0" scale="1 0.001 1"
+  animation="property: object3D.scale.y; from: 0.001; to: 1; delay: 100; dur: 780; easing: easeOutCubic"
+  animation__rotation="property: rotation; to: 360 0 0; loop: true; dur: 3000">
+  <a-text value="S" color="#FFBFF3" width="10"></a-text>
+</a-entity> 
+<a-entity position="-2 0 0" scale="1 0.001 1"
+  animation="property: object3D.scale.y; from: 0.001; to: 1; delay: 700; dur: 600; easing: easeOutCubic"
+  animation__rotation="property: rotation; to: 0 360 0; loop: true; dur: 3000">
+  <a-text value="H" color="#BFFFDD" width="10"></a-text>
+</a-entity> 
+
+    <a-entity position="-1 0 0" scale="1 0.001 1"
+    animation="property: object3D.scale.y; from: 0.001; to: 1; delay: 500; dur: 200; easing: easeOutCubic"
+    animation__rotation="property: rotation; to: 0 0 360; loop: true; dur: 3000">
+    <a-text value="I" color="#EF2D5E" width="10"></a-text>
+  </a-entity> 
+
+
+<a-entity position="0 0 0" scale="1 0.001 1"
+animation="property: object3D.scale.y; from: 0.001; to: 1; delay: 200; dur: 700; easing: easeOutCubic"
+animation__rotation="property: rotation; to: 360 0 0; loop: true; dur: 3000">
+<a-text value="T" color="#CBBFFF" width="10"></a-text>
+</a-entity> 
+
+
+
+<a-entity position="1 0 0" scale="1 0.001 1"
+animation="property: object3D.scale.y; from: 0.001; to: 1; delay: 670; dur: 1000; easing: easeOutCubic"
+animation__rotation="property: rotation; to: 0 0 360; loop: true; dur: 3000">
+<a-text value="A" color="#BFE6FF" width="10"></a-text>
+</a-entity> 
+
+</a-entity>
+    
+<a-entity camera look-controls position="0 1.6 0"></a-entity>
+<a-light type="ambient" color="#FFF"></a-light>
+    <a-light type="directional" color="#FFF" intensity="1" position="2 4 -3"></a-light>
+</a-scene>
+</body>
+  
+</html>
